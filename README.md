@@ -86,14 +86,24 @@
 
 <h3 align="left">GitHub stats</h3>
 
-![GitHub Stats](https://readme-stats-fast.vercel.app/api?username=yous0001&show_icons=true&theme=github_dark)
-
-<br clear="both"/>
-<p align="center">
-  <!-- GitHub Stats Card with circular grade indicator (A/B/C) -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&theme=github_dark" alt="GitHub stats" />
-</p>
-<p align="center">
-  <!-- Additional stats card showing rank/grade -->
-  <img src="https://github-stats-alpha.vercel.app/api?username=yous0001&cc=0d1117&tc=58a6ff&ic=ffffff&bc=30363d" alt="GitHub rank" />
-</p>
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://readme-stats-fast.vercel.app/api?username=yous0001&show_icons=true&theme=github_dark" alt="GitHub stats overview" />
+      <br/>
+      <sub>Main contribution stats</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&theme=github_dark" alt="GitHub activity details" />
+      <br/>
+      <sub>Activity details</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" style="padding-top: 12px;">
+      <img src="https://github-stats-alpha.vercel.app/api?username=yous0001&cc=0d1117&tc=58a6ff&ic=ffffff&bc=30363d" alt="GitHub rank" />
+      <br/>
+      <sub>Overall GitHub rank</sub>
+    </td>
+  </tr>
+</table>
