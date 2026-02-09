@@ -1,4 +1,3 @@
-<!-- markdownlint-disable MD033 MD034 -->
 <h1 align="center">Hi 👋, I'm Yousef Emad Mikhail</h1>
 <h3 align="center">Backend-focused Node.js developer (NestJS / Express) & web penetration tester</h3>
 
@@ -86,6 +85,8 @@
 ---
 
 <h3 align="left">GitHub stats</h3>
+
+![GitHub Stats](https://readme-stats-fast.vercel.app/api?username=yous0001&show_icons=true&theme=github_dark)
 
 <br clear="both"/>
 <p align="center">
