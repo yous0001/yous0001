@@ -16,8 +16,12 @@
 
 <h3 align="left">Connect with me</h3>
 <p align="left">
-  <a href="www.linkedin.com/in/yousefemadmikhail" target="_blank" rel="noreferrer">
+  <a href="https://www.linkedin.com/in/yousefemadmikhail" target="_blank" rel="noreferrer">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yousefemadmikhail" height="30" width="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://yousefemad.vercel.app" target="_blank" rel="noreferrer">
+    <img align="center" src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website" />
   </a>
 </p>
 
