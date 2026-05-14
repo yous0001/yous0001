@@ -1,109 +1,134 @@
-<h1 align="center">Hi 👋, I'm Yousef Emad Mikhail</h1>
-<h3 align="center">Backend-focused Node.js developer (NestJS / Express) & web penetration tester</h3>
+<div align="center">
 
-<img align="right" alt="coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmwjEcPjcRi9cIcPPYwZZpr-J8WEWNvnn7cQ&s">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Yousef%20Emad%20Mikhail&fontSize=38&fontAlignY=36&desc=Backend%20%E2%80%A2%20Node.js%20%E2%80%A2%20NestJS%20%E2%80%A2%20Web%20Security&descAlignY=55&descSize=18&animation=twinkling" alt="header" width="100%"/>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=yous0001&label=Profile%20views&color=0e75b6&style=flat" alt="yous0001" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&multiline=true&width=900&height=100&lines=Backend-focused+Node.js+developer;NestJS+%2B+Express+%7C+Production-ready+APIs;Web+penetration+testing+%26+secure+engineering" alt="typing intro" />
+
+<br/>
+
+<a href="https://github.com/yous0001"><img src="https://komarev.com/ghpvc/?username=yous0001&label=Profile%20views&color=7aa2f7&style=for-the-badge" alt="profile views"/></a>
+<a href="https://github.com/yous0001?tab=followers"><img src="https://img.shields.io/github/followers/yous0001?color=bb9af7&label=Followers&logo=github&style=for-the-badge" alt="followers"/></a>
+<a href="https://github.com/yous0001?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1a1b27?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="repos"/></a>
+
+</div>
+
+<br/>
+
+<table align="center">
+<tr>
+<td width="48%" valign="top" align="center">
+
+<img src="https://github.com/yous0001.png" width="260" alt="Yousef Emad Mikhail — GitHub avatar"/>
+
+<p align="center">
+<sub>Building scalable backends and breaking (then fixing) web apps.</sub>
 </p>
 
-- 🌱 I’m currently deepening my knowledge in **React, Node.js, modern backend architectures & OWASP Top 10 web vulnerabilities**
-- 💼 I work with the **MERN stack** to build scalable, production‑ready web applications
-- 🛡️ I’m passionate about **web application security, bug hunting & secure coding best practices**
-- 👨‍💻 All of my projects are available at **[github.com/yous0001](https://github.com/yous0001)**
-- 📝 Check out my portfolio: **[yousefemad.vercel.app](https://yousefemad.vercel.app)**
-- 📫 Reach me at **mad33833@gmail.com**
+</td>
+<td width="52%" valign="middle">
 
-<h3 align="left">Connect with me</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/yousefemadmikhail" target="_blank" rel="noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yousefemadmikhail" height="30" width="40" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://yousefemad.vercel.app" target="_blank" rel="noreferrer">
-    <img align="center" src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website" />
-  </a>
-</p>
+### Now
 
----
+- Deepening **React**, **Node.js**, **modern backend architectures**, and **OWASP Top 10** web vulnerabilities  
+- Shipping with the **MERN stack** — APIs, services, and dashboards that hold up in production  
 
-<h3 align="left">Tech stack & skills</h3>
+### Focus
 
-- <b>Primary backend</b>: Node.js, NestJS, Express.js, Socket.IO, Bun, REST APIs, GraphQL
-- <b>Databases & ORMs</b>: MongoDB (main), PostgreSQL, MySQL, Redis, Mongoose, Sequelize, TypeORM, Prisma
-- <b>Frontend</b>: React, Next.js (for full‑stack and dashboard UIs), JavaScript (ES6+), TypeScript, HTML5, CSS3, Bootstrap, Tailwind CSS, Sass
-- <b>DevOps & Tools</b>: Docker, Kubernetes, Jenkins, Bitbucket, Git, GitHub, Postman, Linux
-- <b>Testing</b>: Jest
-- <b>Programming languages</b>: JavaScript, TypeScript, Python, C++
-- <b>Security & pentesting</b>: Web application penetration testing, OWASP Top 10, API security, input validation & hardening, basic network and infrastructure security concepts
+- **Web application security**, bug hunting, and **secure-by-default** coding habits  
+- **API design**, hardening, validation, and defensive patterns across the stack  
 
-<h3 align="left">Languages and Tools</h3>
+### Links
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <div style="border: 1px solid #30363d; border-radius: 14px; padding: 14px;">
-        <h4 align="left">Backend stack</h4>
-        <p align="left">
-          <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,socketio,bun,graphql,jest,postman&theme=dark&perline=8" alt="backend stack" />
-        </p>
-      </div>
-      <br/>
-      <div style="border: 1px solid #30363d; border-radius: 14px; padding: 14px;">
-        <h4 align="left">Databases & ORMs</h4>
-        <p align="left">
-          <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,sequelize,prisma&theme=dark&perline=10" alt="databases and orms" />
-        </p>
-        <p align="left">
-          <!-- Mongoose and TypeORM (badge style - very reliable on GitHub) -->
-          <img src="https://img.shields.io/badge/Mongoose-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="mongoose"/>
-          <img src="https://camo.githubusercontent.com/504a44d5544bb95a9d51f9c64de67d5f24290b8e632e6123b67dae2915d32bfe/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970654f524d2d4538333532343f7374796c653d666f722d7468652d6261646765266c6f676f3d747970656f726d266c6f676f436f6c6f723d7768697465" alt="typeorm"/>
-        </p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <div style="border: 1px solid #30363d; border-radius: 14px; padding: 14px;">
-        <h4 align="left">DevOps / CI-CD</h4>
-        <p align="left">
-          <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,bitbucket,git,github,linux&theme=dark&perline=10" alt="devops" />
-        </p>
-      </div>
-      <br/>
-      <div style="border: 1px solid #30363d; border-radius: 14px; padding: 14px;">
-        <h4 align="left">Frontend</h4>
-        <p align="left">
-          <img src="https://skillicons.dev/icons?i=nextjs,react,bootstrap,tailwind,sass,html,css&theme=dark&perline=10" alt="frontend" />
-        </p>
-      </div>
-      <br/>
-      <div style="border: 1px solid #30363d; border-radius: 14px; padding: 14px;">
-        <h4 align="left">Programming languages</h4>
-        <p align="left">
-          <img src="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=dark&perline=10" alt="programming languages" />
-        </p>
-      </div>
-    </td>
-  </tr>
+- Projects → **[github.com/yous0001](https://github.com/yous0001)**  
+- Portfolio → **[yousefemad.vercel.app](https://yousefemad.vercel.app)**  
+- Email → **mad33833@gmail.com**  
+
+</td>
+</tr>
 </table>
 
+<br/>
+
+<div align="center">
+
+### Connect
+
+<a href="https://www.linkedin.com/in/yousefemadmikhail" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://yousefemad.vercel.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:mad33833@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/yous0001" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+</div>
+
+<br/>
+
 ---
 
-<h3 align="left">GitHub stats</h3>
+<br/>
+
+<div align="center">
+
+### Tech stack
+
+</div>
+
+<br/>
+
+| **Backend** | **Data** | **Frontend** |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,socketio,bun,graphql,jest,postman&theme=dark&perline=4" alt="Backend"/> | <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,sequelize,prisma&theme=dark&perline=3" alt="Databases"/> | <img src="https://skillicons.dev/icons?i=nextjs,react,bootstrap,tailwind,sass,html,css&theme=dark&perline=4" alt="Frontend"/> |
 
 <p align="center">
-  <img src="https://readme-stats-fast.vercel.app/api?username=yous0001&show_icons=true&theme=github_dark" alt="GitHub stats overview" />
-  <br/>
-  <sub>Main contribution stats</sub>
+<img src="https://img.shields.io/badge/Mongoose-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="Mongoose"/>
+<img src="https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white" alt="TypeORM"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&theme=github_dark" alt="GitHub activity details" />
-  <br/>
-  <sub>Activity details</sub>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,bitbucket,git,github,linux&theme=dark&perline=10" alt="DevOps"/>
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=js,ts,python,cpp&theme=dark&perline=10" alt="Languages"/>
 </p>
 
-<p align="center">
-  <img src="https://github-stats-alpha.vercel.app/api?username=yous0001&cc=0d1117&tc=58a6ff&ic=ffffff&bc=30363d" alt="GitHub rank" />
-  <br/>
-  <sub>Overall GitHub rank</sub>
-</p>
+<details>
+<summary><b>Full skills breakdown</b> (click to expand)</summary>
+
+<br/>
+
+- **Primary backend:** Node.js, NestJS, Express.js, Socket.IO, Bun, REST APIs, GraphQL  
+- **Databases & ORMs:** MongoDB (main), PostgreSQL, MySQL, Redis, Mongoose, Sequelize, TypeORM, Prisma  
+- **Frontend:** React, Next.js (full‑stack & dashboards), JavaScript (ES6+), TypeScript, HTML5, CSS3, Bootstrap, Tailwind CSS, Sass  
+- **DevOps & tools:** Docker, Kubernetes, Jenkins, Bitbucket, Git, GitHub, Postman, Linux  
+- **Testing:** Jest  
+- **Languages:** JavaScript, TypeScript, Python, C++  
+- **Security & pentesting:** Web application penetration testing, OWASP Top 10, API security, input validation & hardening, basic network and infrastructure security concepts  
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+<div align="center">
+
+### GitHub activity
+
+<img src="https://readme-stats-fast.vercel.app/api?username=yous0001&show_icons=true&theme=github_dark&hide_border=true&border_radius=12" alt="GitHub stats" height="165"/>
+<img src="https://readme-stats-fast.vercel.app/api/top-langs/?username=yous0001&layout=compact&theme=github_dark&hide_border=true&border_radius=12" alt="Top languages" height="165"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&theme=github_dark" alt="Profile details" width="98%"/>
+
+<br/><br/>
+
+<img src="https://github-stats-alpha.vercel.app/api?username=yous0001&cc=0d1117&tc=58a6ff&ic=ffffff&bc=30363d" alt="GitHub rank"/>
+
+<sub>Stats cards use third‑party services; refresh may be delayed.</sub>
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=120&section=footer&animation=twinkling" alt="footer" width="100%"/>
