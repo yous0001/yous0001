@@ -147,12 +147,28 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://readme-stats-fast.vercel.app/api?username=yous0001&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;border_radius=12" alt="GitHub contribution statistics for yous0001" />
-  <img src="https://readme-stats-fast.vercel.app/api/top-langs/?username=yous0001&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;border_radius=12" alt="Most-used languages in my public repositories" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yous0001&amp;card_width=780&amp;card_height=174&amp;border_radius=10&amp;background=161b22&amp;border=30363d&amp;stroke=30363d&amp;ring=c4b5fd&amp;fire=c4b5fd&amp;currStreakLabel=c4b5fd&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;sideLabels=e6edf3&amp;dates=aab4c0&amp;disable_animations=true" />
+    <img src="https://streak-stats.demolab.com/?user=yous0001&amp;card_width=780&amp;card_height=174&amp;border_radius=10&amp;background=f6f8fa&amp;border=d0d7de&amp;stroke=d0d7de&amp;ring=6d28d9&amp;fire=6d28d9&amp;currStreakLabel=6d28d9&amp;currStreakNum=24292f&amp;sideNums=24292f&amp;sideLabels=24292f&amp;dates=57606a&amp;disable_animations=true" width="780" alt="GitHub streak for yous0001 showing total contributions, current streak, and longest streak" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&amp;theme=github_dark" alt="GitHub activity over time for yous0001" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-fast.vercel.app/api?username=yous0001&amp;show_icons=true&amp;custom_title=GitHub%20Statistics&amp;card_width=437&amp;border_radius=10&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=c4b5fd&amp;icon_color=c4b5fd&amp;text_color=e6edf3&amp;disable_animations=true" />
+    <img src="https://readme-stats-fast.vercel.app/api?username=yous0001&amp;show_icons=true&amp;custom_title=GitHub%20Statistics&amp;card_width=437&amp;border_radius=10&amp;bg_color=f6f8fa&amp;border_color=d0d7de&amp;title_color=6d28d9&amp;icon_color=6d28d9&amp;text_color=24292f&amp;disable_animations=true" width="437" alt="GitHub statistics for yous0001" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-fast.vercel.app/api/top-langs/?username=yous0001&amp;layout=compact&amp;langs_count=8&amp;card_width=335&amp;border_radius=10&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=c4b5fd&amp;icon_color=c4b5fd&amp;text_color=e6edf3&amp;disable_animations=true" />
+    <img src="https://readme-stats-fast.vercel.app/api/top-langs/?username=yous0001&amp;layout=compact&amp;langs_count=8&amp;card_width=335&amp;border_radius=10&amp;bg_color=f6f8fa&amp;border_color=d0d7de&amp;title_color=6d28d9&amp;icon_color=6d28d9&amp;text_color=24292f&amp;disable_animations=true" width="335" alt="Most-used languages in my public repositories" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&amp;theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&amp;theme=github" width="780" alt="GitHub contribution activity over time for yous0001" />
+  </picture>
 </p>
 
 <p align="center">
