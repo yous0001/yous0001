@@ -89,6 +89,104 @@ OWASP Top 10, web application penetration testing, API hardening, input and requ
 - **[Reciplore](https://yousefemad.vercel.app/project/2)** — React and Vite frontend with route-level code splitting, session handling, and cart and favorites integration.
 - **[Edrakna landing page](https://yousefemad.vercel.app/project/edrakna)** — TypeScript and React site built with Vite and React Router.
 
+---
+
+<details>
+<summary>Example full-stack architecture</summary>
+
+```mermaid
+flowchart LR
+    UI["React / Next.js client"] -->|"REST or GraphQL"| API["NestJS / Express API"]
+    UI <-->|"Realtime events"| RT["Socket.IO"]
+    API --> DB["MongoDB or PostgreSQL"]
+    API --> CACHE["Redis cache"]
+    API --> RT
+```
+
+</details>
+
+<details>
+<summary>Request validation and authorization</summary>
+
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant A as API
+    participant V as Validation and access control
+    participant D as Data store
+    C->>A: Send HTTPS request
+    A->>V: Validate input and check permissions
+    V-->>A: Return decision
+    alt Invalid input or insufficient permissions
+        A-->>C: Return appropriate 4xx response
+    else Valid and authorized
+        A->>D: Run permitted operation
+        D-->>A: Return result
+        A-->>C: Return response
+    end
+```
+
+</details>
+
+<details>
+<summary>How I approach threat modeling</summary>
+
+```mermaid
+flowchart LR
+    A["Map assets and trust boundaries"] --> B["Identify likely threats"]
+    B --> C["Prioritize mitigations"]
+    C --> D["Verify fixes with regression tests"]
+    D --> E["Revisit when the design changes"]
+    E --> A
+```
+
+</details>
+
+---
+
+[View my contribution calendar](https://github.com/yous0001?tab=overview)
+
+<p align="center">
+  <img src="./github-snake.svg" width="100%" alt="Animated snake moving through my GitHub contribution calendar" />
+</p>
+
+<details>
+<summary>Contribution graph and stats</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yous0001&amp;days=31&amp;custom_title=Daily%20contributions%20over%20the%20last%2031%20days&amp;height=300&amp;radius=10&amp;bg_color=161b22&amp;border_color=30363d&amp;color=e6edf3&amp;title_color=c4b5fd&amp;line=c4b5fd&amp;point=ddd6fe&amp;area=true&amp;area_color=c4b5fd" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yous0001&amp;days=31&amp;custom_title=Daily%20contributions%20over%20the%20last%2031%20days&amp;height=300&amp;radius=10&amp;bg_color=f6f8fa&amp;border_color=d0d7de&amp;color=24292f&amp;title_color=6d28d9&amp;line=6d28d9&amp;point=5b21b6&amp;area=true&amp;area_color=6d28d9" width="780" alt="Line graph of daily GitHub contributions for yous0001 over the last 31 days" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yous0001&amp;card_width=780&amp;card_height=174&amp;border_radius=10&amp;background=161b22&amp;border=30363d&amp;stroke=30363d&amp;ring=c4b5fd&amp;fire=c4b5fd&amp;currStreakLabel=c4b5fd&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;sideLabels=e6edf3&amp;dates=aab4c0&amp;disable_animations=true" />
+    <img src="https://streak-stats.demolab.com/?user=yous0001&amp;card_width=780&amp;card_height=174&amp;border_radius=10&amp;background=f6f8fa&amp;border=d0d7de&amp;stroke=d0d7de&amp;ring=6d28d9&amp;fire=6d28d9&amp;currStreakLabel=6d28d9&amp;currStreakNum=24292f&amp;sideNums=24292f&amp;sideLabels=24292f&amp;dates=57606a&amp;disable_animations=true" width="780" alt="GitHub streak for yous0001 showing total contributions, current streak, and longest streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-fast.vercel.app/api?username=yous0001&amp;show_icons=true&amp;custom_title=GitHub%20Statistics&amp;card_width=437&amp;border_radius=10&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=c4b5fd&amp;icon_color=c4b5fd&amp;text_color=e6edf3&amp;disable_animations=true" />
+    <img src="https://readme-stats-fast.vercel.app/api?username=yous0001&amp;show_icons=true&amp;custom_title=GitHub%20Statistics&amp;card_width=437&amp;border_radius=10&amp;bg_color=f6f8fa&amp;border_color=d0d7de&amp;title_color=6d28d9&amp;icon_color=6d28d9&amp;text_color=24292f&amp;disable_animations=true" width="437" alt="GitHub statistics for yous0001" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-fast.vercel.app/api/top-langs/?username=yous0001&amp;layout=compact&amp;langs_count=8&amp;card_width=335&amp;border_radius=10&amp;bg_color=161b22&amp;border_color=30363d&amp;title_color=c4b5fd&amp;icon_color=c4b5fd&amp;text_color=e6edf3&amp;disable_animations=true" />
+    <img src="https://readme-stats-fast.vercel.app/api/top-langs/?username=yous0001&amp;layout=compact&amp;langs_count=8&amp;card_width=335&amp;border_radius=10&amp;bg_color=f6f8fa&amp;border_color=d0d7de&amp;title_color=6d28d9&amp;icon_color=6d28d9&amp;text_color=24292f&amp;disable_animations=true" width="335" alt="Most-used languages in my public repositories" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&amp;theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&amp;theme=github" width="780" alt="GitHub contribution activity over time for yous0001" />
+  </picture>
+</p>
+
+</details>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:bb9af7,50:7aa2f7,100:1a1b27&amp;height=80&amp;section=footer" width="100%" alt="" />
 </p>
