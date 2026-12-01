@@ -91,67 +91,11 @@ OWASP Top 10, web application penetration testing, API hardening, input and requ
 
 ---
 
-<details>
-<summary>Example full-stack architecture</summary>
-
-```mermaid
-flowchart LR
-    UI["React / Next.js client"] -->|"REST or GraphQL"| API["NestJS / Express API"]
-    UI <-->|"Realtime events"| RT["Socket.IO"]
-    API --> DB["MongoDB or PostgreSQL"]
-    API --> CACHE["Redis cache"]
-    API --> RT
-```
-
-</details>
-
-<details>
-<summary>Request validation and authorization</summary>
-
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant A as API
-    participant V as Validation and access control
-    participant D as Data store
-    C->>A: Send HTTPS request
-    A->>V: Validate input and check permissions
-    V-->>A: Return decision
-    alt Invalid input or insufficient permissions
-        A-->>C: Return appropriate 4xx response
-    else Valid and authorized
-        A->>D: Run permitted operation
-        D-->>A: Return result
-        A-->>C: Return response
-    end
-```
-
-</details>
-
-<details>
-<summary>How I approach threat modeling</summary>
-
-```mermaid
-flowchart LR
-    A["Map assets and trust boundaries"] --> B["Identify likely threats"]
-    B --> C["Prioritize mitigations"]
-    C --> D["Verify fixes with regression tests"]
-    D --> E["Revisit when the design changes"]
-    E --> A
-```
-
-</details>
-
----
-
 [View my contribution calendar](https://github.com/yous0001?tab=overview)
 
 <p align="center">
   <img src="./github-snake.svg" width="100%" alt="Animated snake moving through my GitHub contribution calendar" />
 </p>
-
-<details>
-<summary>Contribution graph and stats</summary>
 
 <p align="center">
   <picture>
@@ -184,8 +128,6 @@ flowchart LR
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yous0001&amp;theme=github" width="780" alt="GitHub contribution activity over time for yous0001" />
   </picture>
 </p>
-
-</details>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:bb9af7,50:7aa2f7,100:1a1b27&amp;height=80&amp;section=footer" width="100%" alt="" />
