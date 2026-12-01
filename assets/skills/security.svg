@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="329" height="48" viewBox="0 0 329 48" role="img">
+  <title>OWASP, web testing, API security, validation, access control, and network security</title>
+  <style>
+    .tile { fill: #242938; }
+    .symbol { stroke: #c4b5fd; }
+    .label { fill: #e6edf3; font: 600 7px system-ui, sans-serif; }
+    @media (prefers-color-scheme: light) {
+      .tile { fill: #f4f2fa; }
+      .symbol { stroke: #6d28d9; }
+      .label { fill: #24292f; }
+    }
+  </style>
+  <g transform="translate(0, 0)">
+    <rect class="tile" width="48" height="48" rx="11"/>
+    <g class="symbol" transform="translate(14 7)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 2 17 5v4c0 5-3 8-7 10-4-2-7-5-7-10V5z"/><path d="m7 10 2 2 4-4"/>
+    </g>
+    <text class="label" x="24" y="37" text-anchor="middle">OWASP</text>
+  </g>
+  <g transform="translate(56, 0)">
+    <rect class="tile" width="48" height="48" rx="11"/>
+    <g class="symbol" transform="translate(14 7)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="3" width="16" height="11" rx="2"/><path d="M2 6h16m-9 2-2 2 2 2m2-4 2 2-2 2m-5 6h8"/>
+    </g>
+    <text class="label" x="24" y="37" text-anchor="middle">Web testing</text>
+  </g>
+  <g transform="translate(112, 0)">
+    <rect class="tile" width="48" height="48" rx="11"/>
+    <g class="symbol" transform="translate(14 7)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m6 4-3 3 3 3m8-6 3 3-3 3"/><rect x="6" y="12" width="8" height="6" rx="1"/><path d="M8 12v-2a2 2 0 0 1 4 0v2"/>
+    </g>
+    <text class="label" x="24" y="37" text-anchor="middle">API security</text>
+  </g>
+  <g transform="translate(168, 0)">
+    <rect class="tile" width="48" height="48" rx="11"/>
+    <g class="symbol" transform="translate(14 7)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="14" height="15" rx="2"/><path d="M7 3V2h6v1m-6 8 2 2 4-5"/>
+    </g>
+    <text class="label" x="24" y="37" text-anchor="middle">Validation</text>
+  </g>
+  <g transform="translate(224, 0)">
+    <rect class="tile" width="48" height="48" rx="11"/>
+    <g class="symbol" transform="translate(14 7)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7" cy="8" r="4"/><path d="m10 11 7 7m-2-2 2-2m-4 0 2-2"/>
+    </g>
+    <text class="label" x="24" y="37" text-anchor="middle">Access</text>
+  </g>
+  <g transform="translate(280, 0)">
+    <rect class="tile" width="48" height="48" rx="11"/>
+    <g class="symbol" transform="translate(14 7)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10" cy="4" r="2"/><circle cx="4" cy="15" r="2"/><circle cx="16" cy="15" r="2"/><path d="m9 6-4 7m6-7 4 7m-9 2h8"/>
+    </g>
+    <text class="label" x="24" y="37" text-anchor="middle">Networking</text>
+  </g>
+</svg>
