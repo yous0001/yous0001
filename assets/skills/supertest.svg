@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img">
+  <title>Supertest</title>
+  <style>
+    .tile { fill: #242938; }
+    .symbol { stroke: #c4b5fd; }
+    .label { fill: #e6edf3; font: 600 7px system-ui, sans-serif; }
+    @media (prefers-color-scheme: light) {
+      .tile { fill: #f4f2fa; }
+      .symbol { stroke: #6d28d9; }
+      .label { fill: #24292f; }
+    }
+  </style>
+  <g transform="translate(0, 0)">
+    <rect class="tile" width="48" height="48" rx="11"/>
+    <g class="symbol" transform="translate(14 7)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="3" width="16" height="13" rx="2"/><path d="M2 6h16m-12 5 3 3 5-5"/>
+    </g>
+    <text class="label" x="24" y="37" text-anchor="middle">Supertest</text>
+  </g>
+</svg>
